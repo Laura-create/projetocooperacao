@@ -1,0 +1,141 @@
+/* Reset e base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #f8f1ea;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  font-weight: bold;
+  color: #556b2f;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(to right, #e5b2ca 50%, transparent 50%);
+  padding-top: 80px;
+}
+
+.hero-texto {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.hero-texto h1 {
+  font-size: 3rem;
+  color: #556b2f;
+}
+
+.hero-imagem {
+  flex: 1;
+  background-image: url('img-hero.jpg'); /* Substitua pela imagem real */
+  background-size: cover;
+  background-position: center;
+}
+
+/* Seções */
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 4rem 2rem;
+  gap: 2rem;
+}
+
+.texto {
+  flex: 1;
+  min-width: 300px;
+}
+
+.texto h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.texto p {
+  color: #333;
+}
+
+.imagem.redonda {
+  flex: 1;
+  min-width: 200px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Carrossel */
+.carrossel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.imagens-circulares {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.imagens-circulares img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.arrow {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .section {
+    flex-direction: column;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
